@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Online Leave APP</string>
+    <string name="title_activity_main">Online Leave APP</string>
+    <string name="package_name">com.onlineleaveapp.app</string>
+    <string name="custom_url_scheme">com.onlineleaveapp.app</string>
+</resources>

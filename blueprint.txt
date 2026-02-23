@@ -1,0 +1,42 @@
+heyy buddy I need to do project like  leave management system .
+
+ 1. index page-in index page at the top I need college name and logo and theme dark or light .And the index page register ,login,hod page ,admin page ,help page  and the bottom footer page of the college
+
+2.register page-In register page Add student name,student register number,Department ,student mobile number,parent number ,email address,native address and password for that student login at last for registration the otp sends to student mobile number and email address.
+
+3.login page-in login page I want to enter student email or registration number and password to login and verify the otp to login the otp sends to mobile number or email.
+
+4.Leave Apply page- In this page the student wants to enter in the apply leave reason and date from-to ..and submit button After down Student leave status history of applying leave and status want to show for that student if the student apply the leave the status should pending after approved by admin the status should be change.after logout button when pressed logout the page redirect to home page.After applied leave the message of applied leave notified to hod.
+
+5.hod page- In hod page before entering to hod page, hod login page is required because hod is authorized page so entering before hod page, hod login page username and password for hod of each department different hod so CSE,Cyber,ECE,EEE,AI&DS,CSD,CSBS,ACT,AIML,MECH each hod different username and password.After logined   Student name,	Reason	,Dates,	Parent Contact,	HOD Remark ,Action are i required.in hod remark the hod enter their remarks,action verify and forword to admin it will notified to admin.
+
+6.admin page-In admim page before entering to  admin page, admin login page is required because admin is authorized page so entering before admin page, admin login page username and password for admin  login. After loginned  Student name,	Reason,	HOD Remark,	Dates,	Status	Action -approved or rejected are given by admin if approved or rejected the message notification sends to student.
+
+7.Help page - In help page I need principal details , department detail the department are CSE,Cyber,ECE,EEE,AI&DS,CSD,CSBS,ACT,AIML,MECH  in this departments the staff name and contact details with their image are needed after that you give your idea for help page
+
+8.And I need logo,college name and theme change lightor dark mode in the top of every single page and i need back to home page at every single page ..home means index page.
+
+
+now please give full code using html,css,javascript and MySQL for my sql database name is Student_leave And help me how to run with clear explainaton.
+
+
+
+
+
+
+
+https://dashboard.convex.dev/d/wonderful-marmot-616
+
+
+
+
+<div className="mb-6 p-4 bg-blue-50 dark:bg-blue-900 rounded border">
+            <h3 className="font-semibold text-blue-800 dark:text-blue-200 mb-2">Demo Credentials:</h3>
+            <div className="text-sm text-blue-700 dark:text-blue-300 space-y-1">
+              <p><strong>CSE HOD:</strong> hod_cse / cse123</p>
+              <p><strong>CYBER HOD:</strong> hod_cyber / cyber123</p>
+              <p><strong>ECE HOD:</strong> hod_ece / ece123</p>
+              <p><strong>EEE HOD:</strong> hod_eee / eee123</p>
+              <p><strong>AI&DS HOD:</strong> hod_ai&ds / ai&ds123</p>
+            </div>
+          </div>
